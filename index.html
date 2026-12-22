@@ -416,6 +416,24 @@ body{margin:0;background:#1f4230;overflow-x:hidden}
   var st = { name: '', wedding: true, reception: true, declined: false, guests: 1, veg: 0, warn: false, nameWarn: false, sending: false, sent: false, failed: false };
   var all = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
 
+  // Visit counting (Google Analytics). Never sends names; does nothing outside the real site.
+  var GA_ID = 'G-60CP8YZ5CN';
+  function track() {}
+  if (GA_ID && /(^|\.)joelandsharon\.com$/.test(location.hostname)) {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+    var ga = document.createElement('script');
+    ga.async = true; ga.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(ga);
+    track = function (name, data) { window.gtag('event', name, data || {}); };
+  }
+  all('a[href*="google.com/maps"]').forEach(function (a) { a.addEventListener('click', function () { track('map_opened'); }); });
+  all('a[href*="wa.me/"]').forEach(function (a) {
+    a.addEventListener('click', function () { track('whatsapp_opened', { side: a.href.indexOf('919922707520') > 0 ? 'Joel' : 'Sharon' }); });
+  });
+
   function toggle(key) {
     var other = key === 'wedding' ? 'reception' : 'wedding';
     st.warn = false;
@@ -454,8 +472,8 @@ body{margin:0;background:#1f4230;overflow-x:hidden}
     var stop = new AbortController(), timer = setTimeout(function () { stop.abort(); }, 30000);
     // The reply counts as sent only when the sheet confirms that it was saved.
     (RSVP_URL ? fetch(RSVP_URL, { method: 'POST', body: body, signal: stop.signal }).then(function (r) { return r.json(); }) : Promise.reject())
-      .then(function (r) { if (!r || r.ok !== true) throw 0; st.sent = true; })
-      .catch(function () { st.failed = true; })
+      .then(function (r) { if (!r || r.ok !== true) throw 0; st.sent = true; track('rsvp_sent', { coming: no ? 'No' : 'Yes' }); })
+      .catch(function () { st.failed = true; track('rsvp_failed'); })
       .then(function () {
         clearTimeout(timer); st.sending = false; draw();
         if (st.sent) all('[role=status]').forEach(function (n) { if (n.offsetParent) n.scrollIntoView({ block: 'center' }); });
