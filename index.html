@@ -456,7 +456,10 @@ body{margin:0;background:#1f4230;overflow-x:hidden}
     (RSVP_URL ? fetch(RSVP_URL, { method: 'POST', body: body, signal: stop.signal }).then(function (r) { return r.json(); }) : Promise.reject())
       .then(function (r) { if (!r || r.ok !== true) throw 0; st.sent = true; })
       .catch(function () { st.failed = true; })
-      .then(function () { clearTimeout(timer); st.sending = false; draw(); });
+      .then(function () {
+        clearTimeout(timer); st.sending = false; draw();
+        if (st.sent) all('[role=status]').forEach(function (n) { if (n.offsetParent) n.scrollIntoView({ block: 'center' }); });
+      });
   }
 
   function values() {
