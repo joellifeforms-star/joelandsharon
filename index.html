@@ -16,7 +16,10 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
-<link rel="preload" href="arc-script.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/avif" href="garden-phone.avif" media="(max-width:699.98px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" href="envelope-phone.avif" media="(max-width:699.98px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" href="garden.avif" media="(min-width:700px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" href="envelope.avif" media="(min-width:700px)" fetchpriority="high">
 <style>
 @font-face{font-family:'TC Hamilton Arc Script';src:url(arc-script.woff2) format('woff2');font-display:swap}
 @font-face{font-family:'Libre Baskerville';font-weight:400 700;src:url(baskerville.woff2) format('woff2');font-display:swap}
@@ -26,6 +29,7 @@
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:#1f4230;overflow-x:hidden}
 :root{--u:calc(100vw/360);--ivory:#f2eee4;--forestgreen:#1f4230;--merlot:#6c171e}
+picture{display:contents}
 [data-if]{display:contents}[hidden]{display:none!important}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .phone{display:block}.desk{display:none}
@@ -121,10 +125,10 @@ body{margin:0;background:#1f4230;overflow-x:hidden}
 <main>
 <div class="phone" style="position: relative; width: calc(var(--u)*360); height: calc(var(--u)*5635); overflow: hidden; background: #1f4230; font-family: 'Libre Baskerville', Georgia, serif; color: #faf7f0">
 
-<img class="a" src="garden-phone.webp" alt="" style="position: absolute; left: 0; top: 0; width: calc(var(--u)*360); height: calc(var(--u)*800); object-fit: cover">
-<img class="a" src="envelope.webp" alt="" style="left: calc(var(--u)*70.5); top: calc(var(--u)*267); width: calc(var(--u)*219); height: calc(var(--u)*266); filter: brightness(0.94) contrast(0.9) sepia(0.08); position: absolute; object-fit: cover; object-position: 50% 0%">
+<picture><source media="(min-width:700px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACw="><source type="image/avif" srcset="garden-phone.avif"><img fetchpriority="high" class="a" src="garden-phone.webp" alt="" style="background: url(data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAABQBQCdASoUACwAPu1ssFEppaSipWsxMB2JROACaYCWW1N7HuGFRrQUjhLRAohTbmlh19AA/vSUyXHyl1/HA8CLVyd7IcLui1hL8RdzAPduGf+VvVEBjLVmxu5Jmau5dhWiggVZaWQblJMabNFacs78NCGEhxqAuLlUdgcUCoi4AN9jaV5GSFTSTQhTI1h070k/+JhnNeQ1Pp1pSPLj9hMn13DioTHClKguDlIoI+QFKXwuFTSACd2pGhrKGfR8AAA=) 50% 50% / cover; position: absolute; left: 0; top: 0; width: calc(var(--u)*360); height: calc(var(--u)*800); object-fit: cover"></picture>
+<picture><source media="(min-width:700px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACw="><source type="image/avif" srcset="envelope-phone.avif"><img fetchpriority="high" class="a" src="envelope-phone.webp" alt="" style="left: calc(var(--u)*70.5); top: calc(var(--u)*267); width: calc(var(--u)*219); height: calc(var(--u)*266); filter: brightness(0.94) contrast(0.9) sepia(0.08); position: absolute; object-fit: cover; object-position: 50% 0%"></picture>
 
-<img loading="lazy" decoding="async" class="a" src="lake-phone.webp" alt="" style="position: absolute; left: 0; top: calc(var(--u)*800); width: calc(var(--u)*360); height: calc(var(--u)*800); object-fit: cover">
+<picture><source type="image/avif" srcset="lake-phone.avif"><img loading="lazy" decoding="async" class="a" src="lake-phone.webp" alt="" style="background: url(data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAACwBgCdASoUACwAPu1mqU6ppaOiKrgN+TAdiWUAwzRQ30zBoBokTAfp7HB7GGY/mPXkYmJEQcn9/+nTDV8QAAD+9EDUostSwiIQAPNW+9/rjzjjql6XBUnjvClH36FtruZnB21ZSotltffODcZWPs74AAwiMHfy5bd0E+yyQyNEzY6BOD0aa0vf27zvSaNC0KcjHCAp1na4oVpJx9FeFvcdLyq3SxPdQr0DiY6CbabyIrh9FcUayaUF0eBHGEHEXm6TJ5AAAAA=) 50% 50% / cover; position: absolute; left: 0; top: calc(var(--u)*800); width: calc(var(--u)*360); height: calc(var(--u)*800); object-fit: cover"></picture>
 <div aria-hidden="true" style="position: absolute; left: 0; top: calc(var(--u)*800); width: calc(var(--u)*360); height: calc(var(--u)*800); pointer-events: none; background: linear-gradient(to bottom, rgba(12, 13, 11, 0.50) 0%, rgba(12, 13, 11, 0.42) 28%, rgba(12, 13, 11, 0.25) 52%, rgba(12, 13, 11, 0.09) 74%, rgba(12, 13, 11, 0) 92%)"></div>
 <p class="a ctr caps nw" style="top: calc(var(--u)*907); font-size: calc(var(--u)*12); font-weight: 500; line-height: normal; left: 0; position: absolute">To the Wedding Of</p>
 <h1 class="a script nw" style="position: absolute; left: calc(var(--u)*90); top: calc(var(--u)*976); font-size: calc(var(--u)*92); transform: rotate(-8deg); color: #faf7f0">Joel</h1>
@@ -134,8 +138,8 @@ body{margin:0;background:#1f4230;overflow-x:hidden}
 <p class="a script" style="left: calc(var(--u)*57.73); top: calc(var(--u)*1668); width: calc(var(--u)*244.53); font-size: calc(var(--u)*36); line-height: 0.85; text-align: center; color: #faf7f0; position: absolute">“He has made everything beautiful in its time.”</p>
 <p class="a ctr caps nw" style="top: calc(var(--u)*1750); font-size: calc(var(--u)*8); line-height: normal; left: 0; position: absolute">Ecclesiastes 3:11</p>
 
-<img loading="lazy" decoding="async" class="a" src="hills-phone.webp" alt="" style="left: calc(var(--u)*-1); top: calc(var(--u)*1825); width: calc(var(--u)*362); height: calc(var(--u)*702); object-fit: cover; clip-path: inset(calc(var(--u)*2) 0 0 0); position: absolute">
-<img loading="lazy" decoding="async" class="a" src="lace-phone.webp" alt="" style="left: calc(var(--u)*8.62); top: calc(var(--u)*1933.16); width: calc(var(--u)*343.82); height: calc(var(--u)*488.73); position: absolute">
+<picture><source type="image/avif" srcset="hills-phone.avif"><img loading="lazy" decoding="async" class="a" src="hills-phone.webp" alt="" style="background: url(data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADQBACdASoUACAAPtlgo02oJiMiN/qoAQAbCWUAyJgilG7Un8sATaQvMVcABzHBMAD+i7npyZ3jObNd++waymeLibWRSUheVpEqpe7VB1zaviO4HSRpzTRKree1P/b/RNAsNaNW7egYTRAUA6mHCiRDprgAAA==) 50% 50% / cover; left: calc(var(--u)*-1); top: calc(var(--u)*1825); width: calc(var(--u)*362); height: calc(var(--u)*702); object-fit: cover; clip-path: inset(calc(var(--u)*2) 0 0 0); position: absolute"></picture>
+<picture><source type="image/avif" srcset="lace-phone.avif"><img loading="lazy" decoding="async" class="a" src="lace-phone.webp" alt="" style="left: calc(var(--u)*8.62); top: calc(var(--u)*1933.16); width: calc(var(--u)*343.82); height: calc(var(--u)*488.73); position: absolute"></picture>
 <p class="a ctr caps nw b" style="top: calc(var(--u)*2040); font-size: calc(var(--u)*8); line-height: 1; color: #1f4230; left: 0; position: absolute">By the Grace of God</p>
 <p class="a" style="left: calc(var(--u)*108.06); top: calc(var(--u)*2075.75); width: calc(var(--u)*143.87); font-size: calc(var(--u)*10); line-height: 1.6; text-align: center; color: #1f4230; position: absolute">S/o Mr. Alex Behanan &amp; Mrs. Ancy Alex</p>
 <p class="a ctr script nw" style="top: calc(var(--u)*2114.5); font-size: calc(var(--u)*32); color: #1f4230; left: 0; position: absolute">Joel Alex</p>
@@ -155,7 +159,7 @@ body{margin:0;background:#1f4230;overflow-x:hidden}
 <a class="pill caps nw" href="https://www.google.com/maps/search/?api=1&amp;query=Ordnance%20Factory%20Club%20Khadki%20Pune" target="_blank" rel="noopener" style="left: calc(var(--u)*76); top: calc(var(--u)*2685); width: calc(var(--u)*208); height: calc(var(--u)*46); border-radius: calc(var(--u)*23); position: absolute; background-color: var(--forestgreen, #1f4230); color: var(--ivory, #f2eee4)">View on map</a>
 
 <div class="a" style="left: 0; top: calc(var(--u)*2818); width: calc(var(--u)*360); height: calc(var(--u)*620.08); background: #faf7f0; position: absolute"></div>
-<img loading="lazy" decoding="async" class="a" src="swans.webp" alt="" style="left: calc(var(--u)*126.31); top: calc(var(--u)*2770); width: calc(var(--u)*107.37); height: calc(var(--u)*96.28); position: absolute">
+<picture><source type="image/avif" srcset="swans.avif"><img loading="lazy" decoding="async" class="a" src="swans.webp" alt="" style="left: calc(var(--u)*126.31); top: calc(var(--u)*2770); width: calc(var(--u)*107.37); height: calc(var(--u)*96.28); position: absolute"></picture>
 <h2 class="a ctr script nw" style="top: calc(var(--u)*2894); font-size: calc(var(--u)*35); color: #122208; left: 0; position: absolute">Dress Code for the Wedding</h2>
 <p class="a it" style="left: calc(var(--u)*71.75); top: calc(var(--u)*2944); width: calc(var(--u)*216.5); font-size: calc(var(--u)*10); line-height: 1.55; text-align: center; color: var(--forestgreen, #1f4230); position: absolute">Come in a saree, a suit, a dress or a kurta. If you’d like to match the day, these are the colours we love.</p>
 <img loading="lazy" decoding="async" class="a" src="colours.svg" alt="Guest colours: dusty blue, clay, thicket, olive, capers, chartreuse, mustard, burnt orange, terracotta, wood brown, taupe, warm blush, dusty mauve, plum and aubergine" style="left: calc(var(--u)*68); top: calc(var(--u)*3013); width: calc(var(--u)*224); height: calc(var(--u)*321); object-fit: cover; object-position: 65.3031% 93.7469%; position: absolute">
@@ -247,14 +251,14 @@ body{margin:0;background:#1f4230;overflow-x:hidden}
 <div class="page desk" style="width: 100%; overflow: hidden; background: #1f4230; font-family: 'Libre Baskerville', Georgia, serif; color: #faf7f0">
 
 <section style="position: relative; height: 900px; overflow: hidden">
-<img src="garden.webp" alt="" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
-<img class="env" src="envelope.webp" alt="You’re invited" style="position: absolute; left: calc(50% - 246px); top: 147px; width: 492px; height: 606px; filter: brightness(0.94) contrast(0.9) sepia(0.08)">
+<picture><source media="(max-width:699.98px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACw="><source type="image/avif" srcset="garden.avif"><img fetchpriority="high" src="garden.webp" alt="" style="background: url(data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoUAA0APu1iqU2ppaQiMAgBMB2JYgC7ACFiju0NOKFAAP7w1HeKEMw2sOSZkZV/tJYzUgI++vDWU09z1ymtfHR72Gz7wwKkDLCG3wAA) 50% 50% / cover; position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%"></picture>
+<picture><source media="(max-width:699.98px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACw="><source type="image/avif" srcset="envelope.avif"><img fetchpriority="high" class="env" src="envelope.webp" alt="You’re invited" style="position: absolute; left: calc(50% - 246px); top: 147px; width: 492px; height: 606px; filter: brightness(0.94) contrast(0.9) sepia(0.08)"></picture>
 </section>
 
 
 
 <section style="position: relative; height: 900px; overflow: hidden">
-<img loading="lazy" decoding="async" src="lake.webp" alt="Two swans on a still lake" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: 80% 50%">
+<picture><source type="image/avif" srcset="lake.avif"><img loading="lazy" decoding="async" src="lake.webp" alt="Two swans on a still lake" style="background: url(data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoUAAsAPu1kqk4ppaQiMAgBMB2JZQC7ACG7NayEDHHprtygAP7r4D+gcL9FaxQ+jwc9phBr/7R3VvzTx32m/xHSv3zWZHSf6elhOCfDHxQS9Cd6wvcpgAAA) 50% 50% / cover; position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: 80% 50%"></picture>
 <div class="names" style="position: absolute; left: 11%; top: 150px; width: 576px; height: 560px">
 <p style="position: absolute; left: -26px; top: 0px; width: 100%; margin: 0; font-size: 24px; font-weight: 500; line-height: 1.2; text-align: center; text-transform: uppercase; white-space: nowrap">To the Wedding Of</p>
 <h1 class="script nw" style="position: absolute; left: 113px; top: 83px; margin: 0; font-size: 163px; line-height: 1; transform: rotate(-8deg); color: #faf7f0">Joel</h1>
@@ -267,9 +271,9 @@ body{margin:0;background:#1f4230;overflow-x:hidden}
 </section>
 
 <section style="position: relative; height: 1090px; overflow: hidden">
-<img loading="lazy" decoding="async" src="hills.webp" alt="" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 34%">
+<picture><source type="image/avif" srcset="hills.avif"><img loading="lazy" decoding="async" src="hills.webp" alt="" style="background: url(data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACQBACdASoUACMAPuVeqU2pJSQmMAqpIByJZQDJTCFjXAUwEGuJnlofNX00FCAA/lHZi+laHaL46uuN+RL53DKFW1wMF1ej1mEi0Vk9N+e58C75bizO9+7sSV+ZuqPlrjXrM6Kz7Jug63QD2ShOIAAA) 50% 50% / cover; position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 34%"></picture>
 <div class="lace" style="position: absolute; left: calc(50% - 300px); top: 145px; width: 600px; height: 800px; color: #1f4230">
-<img loading="lazy" decoding="async" src="lace.webp" alt="" style="position: absolute; left: -23.2px; top: -14.3px; width: 646.4px; height: 828.2px; max-width: none">
+<picture><source type="image/avif" srcset="lace.avif"><img loading="lazy" decoding="async" src="lace.webp" alt="" style="position: absolute; left: -23.2px; top: -14.3px; width: 646.4px; height: 828.2px; max-width: none"></picture>
 <p style="position: absolute; left: 0; top: 167.1px; width: 100%; margin: 0; font-size: 13.6px; text-align: center; white-space: nowrap; line-height: 1; font-weight: 700; text-transform: uppercase">By the Grace of God</p>
 <p style="position: absolute; left: 0; top: 227.9px; width: 100%; margin: 0; font-size: 17.0px; text-align: center; white-space: nowrap; line-height: 1.6">S/o Mr. Alex Behanan &amp;<br>Mrs. Ancy Alex</p>
 <p style="position: absolute; left: 0; top: 293.8px; width: 100%; margin: 0; font-size: 54.4px; text-align: center; white-space: nowrap; font-family: 'TC Hamilton Arc Script', cursive; line-height: 1">Joel Alex</p>
@@ -292,7 +296,7 @@ body{margin:0;background:#1f4230;overflow-x:hidden}
 </section>
 
 <section style="position: relative; padding: 134px 40px 112px; background: #faf7f0; color: #1f4230; text-align: center">
-<img loading="lazy" decoding="async" src="swans.webp" alt="" style="position: absolute; left: calc(50% - 97px); top: -87px; width: 194px; height: 174px">
+<picture><source type="image/avif" srcset="swans.avif"><img loading="lazy" decoding="async" src="swans.webp" alt="" style="position: absolute; left: calc(50% - 97px); top: -87px; width: 194px; height: 174px"></picture>
 <h2 class="script h" style="margin: 0; font-size: 72px; line-height: 1; color: #122208">Dress Code for the Wedding</h2>
 <p style="margin: 0 auto; max-width: 620px; font-size: 18px; font-style: italic; line-height: 1.6; text-wrap: balance; color: #1f4230; margin-top: 24px">Come in a saree, a suit, a dress or a kurta. If you’d like to match the day, these are the colours we love.</p>
 <div class="stamps" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 40px 32px; max-width: 980px; margin: 64px auto 0">
@@ -426,7 +430,9 @@ body{margin:0;background:#1f4230;overflow-x:hidden}
     window.gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
     var ga = document.createElement('script');
     ga.async = true; ga.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
-    document.head.appendChild(ga);
+    // Loads after the page itself, so it never slows a guest down.
+    var addGa = function () { document.head.appendChild(ga); };
+    if (document.readyState === 'complete') addGa(); else window.addEventListener('load', addGa);
     track = function (name, data) { window.gtag('event', name, data || {}); };
   }
   all('a[href*="google.com/maps"]').forEach(function (a) { a.addEventListener('click', function () { track('map_opened'); }); });
@@ -503,6 +509,19 @@ body{margin:0;background:#1f4230;overflow-x:hidden}
     n.addEventListener(n.tagName === 'INPUT' ? (n.type === 'checkbox' ? 'change' : 'input') : 'click', function (e) { act[n.dataset.on](e); draw(); });
   });
   all('form').forEach(function (f) { f.removeAttribute('onsubmit'); f.addEventListener('submit', function (e) { e.preventDefault(); submit(e); }); });
+  // How long the first screen took on this guest's connection, in three simple groups.
+  window.addEventListener('load', function () {
+    var t = performance.now() / 1000;
+    track(t < 3 ? 'speed_under_3s' : t < 6 ? 'speed_3_to_6s' : 'speed_over_6s');
+  });
+  // Once the first screen is in, fetch the remaining pictures quietly so nothing pops in while scrolling.
+  window.addEventListener('load', function () {
+    var left = all('img[loading=lazy]').filter(function (n) { return n.closest('.phone, .desk').offsetParent !== null || n.closest('.phone, .desk').offsetWidth > 0; });
+    (function next() {
+      var n = left.shift(); if (!n) return;
+      if (!n.complete) { n.addEventListener('load', next, { once: true }); n.addEventListener('error', next, { once: true }); n.loading = 'eager'; } else { next(); }
+    }());
+  });
   draw();
   setInterval(draw, 1000);
 }());
