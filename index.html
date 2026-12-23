@@ -123,7 +123,7 @@ picture{display:contents}
 </head>
 <body>
 <main>
-<div class="phone" style="position: relative; width: calc(var(--u)*360); height: calc(var(--u)*6213); overflow: hidden; background: #1f4230; font-family: 'Libre Baskerville', Georgia, serif; color: #faf7f0">
+<div class="phone" style="position: relative; width: calc(var(--u)*360); height: calc(var(--u)*6392); overflow: hidden; background: #1f4230; font-family: 'Libre Baskerville', Georgia, serif; color: #faf7f0">
 
 <picture><source media="(min-width:700px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACw="><source type="image/avif" srcset="canopy-phone.avif"><img fetchpriority="high" class="a" src="canopy-phone.webp" alt="" style="background: url(data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAACwBQCdASoSACgAPu1wtFKppiUipWmZMB2JZQDCgAW0CEF1pvdI3don3HQcSs6g8zPwcNYqGvAAzeM3zHB0bnFLk/gIyootYtPnLi1HnwHgl1HmCiwv0+KnP8ZWavaCgzopP9tlm1tirZPOHLKx1dOf7r+j/iufJO9GmUT/w6dKAjyVh6LalyUngcZK7El4AcQYSnf9h+ZIOKp/91XQ/5ZzO9inWhx/gzDca391MDVDgh9VqtR2dA/S4WQgAA==) 50% 50% / cover; position: absolute; left: 0; top: 0; width: calc(var(--u)*360); height: calc(var(--u)*800); object-fit: cover"></picture>
 <picture><source media="(min-width:700px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACw="><source type="image/avif" srcset="envelope-phone.avif"><img fetchpriority="high" class="a" src="envelope-phone.webp" alt="" style="left: calc(var(--u)*44); top: calc(var(--u)*235); width: calc(var(--u)*272); height: calc(var(--u)*330); filter: brightness(0.94) contrast(0.9) sepia(0.08); position: absolute; object-fit: cover; object-position: 50% 0%"></picture>
@@ -178,7 +178,7 @@ picture{display:contents}
 <img loading="lazy" decoding="async" class="a" src="ornament-brown.svg" alt="" style="position: absolute; left: calc(var(--u)*130); top: calc(var(--u)*3770); width: calc(var(--u)*100); height: calc(var(--u)*20)">
 <p class="a" style="position: absolute; left: calc(var(--u)*44); top: calc(var(--u)*3812); width: calc(var(--u)*272); font-size: calc(var(--u)*12); line-height: 1.6; text-align: center; text-wrap: balance; font-style: italic; color: var(--forestgreen, #1f4230)">Your presence is the only gift we need, so we kindly ask for no bouquets or gifts.</p>
 
-<div style="position: absolute; box-sizing: border-box; left: 0; top: calc(var(--u)*3892); z-index: 1; width: calc(var(--u)*360); height: calc(var(--u)*964); padding-top: calc(var(--u)*56)">
+<div style="position: absolute; box-sizing: border-box; left: 0; top: calc(var(--u)*3892); z-index: 1; width: calc(var(--u)*360); height: calc(var(--u)*1143); padding-top: calc(var(--u)*56)">
 <h2 style="margin: 0; font-family: 'Libre Baskerville', Georgia, serif; font-size: calc(var(--u)*28); font-weight: 400; line-height: 1.25; letter-spacing: calc(var(--u)*8); text-indent: calc(var(--u)*8); text-align: center; color: #fcf7ef">RSVP</h2>
 <p style="margin: calc(var(--u)*14) auto 0; width: calc(var(--u)*272); font-size: calc(var(--u)*12); font-style: italic; line-height: 1.6; text-align: center; text-wrap: balance; color: #f2eee4">Kindly reply by <span style="white-space: nowrap">15<sup>th</sup> January 2027</span>, so we can make the right arrangements and host everyone well.</p>
 <div data-if="notSent">
@@ -193,6 +193,14 @@ picture{display:contents}
 <p id="v2-whatsapp-hint" class="hint">Outside India? Please add your country code.</p>
 <div data-if="phoneWarn" hidden>
 <p class="err" role="alert">Please enter your full WhatsApp number.</p>
+</div>
+<div role="radiogroup" aria-labelledby="v2-side">
+<p id="v2-side" class="cap" style="margin-top: calc(var(--u)*44)">Whose side are you from?</p>
+<label class="row"><input class="sr" type="radio" name="v2-side" value="Joel" data-checked="sideJoel" data-on="setSide"><span class="ent">Joel’s side</span><span class="mark"><svg style="width:calc(var(--u)*11);height:calc(var(--u)*9)" viewBox="0 0 11 9" aria-hidden="true"><path d="M1.2 4.6l2.8 2.8L9.8 1.2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></label>
+<label class="row"><input class="sr" type="radio" name="v2-side" value="Sharon" data-checked="sideSharon" data-on="setSide"><span class="ent">Sharon’s side</span><span class="mark"><svg style="width:calc(var(--u)*11);height:calc(var(--u)*9)" viewBox="0 0 11 9" aria-hidden="true"><path d="M1.2 4.6l2.8 2.8L9.8 1.2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></label>
+</div>
+<div data-if="sideWarn" hidden>
+<p class="err" role="alert">Please choose Joel’s side or Sharon’s side.</p>
 </div>
 <p class="cap" style="margin-top: calc(var(--u)*44)">Will you join us?</p>
 <label class="row"><input class="sr" type="checkbox" name="wedding" data-checked="wedding" data-on="toggleWedding"><span class="ent">The Ceremony</span><span class="mark"><svg style="width:calc(var(--u)*11);height:calc(var(--u)*9)" viewBox="0 0 11 9" aria-hidden="true"><path d="M1.2 4.6l2.8 2.8L9.8 1.2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></label>
@@ -228,6 +236,7 @@ picture{display:contents}
 </div>
 </div>
 
+<div class="a" style="left: 0; top: calc(var(--u)*179)">
 <div class="a" style="left: 0; top: calc(var(--u)*4856); width: calc(var(--u)*360); height: calc(var(--u)*231.94); position: absolute; background-color: var(--forestgreen, #1f4230)"></div>
 <h2 class="a ctr script nw" style="top: calc(var(--u)*4905); font-size: calc(var(--u)*35); color: #f2eee4; left: 0; position: absolute">The Days Until Forever</h2>
 <div class="box" style="left: calc(var(--u)*42); top: calc(var(--u)*4954); position: absolute"></div><div class="box" style="left: calc(var(--u)*112.7); top: calc(var(--u)*4954); position: absolute"></div><div class="box" style="left: calc(var(--u)*183.4); top: calc(var(--u)*4954); position: absolute"></div><div class="box" style="left: calc(var(--u)*254.1); top: calc(var(--u)*4954); position: absolute"></div>
@@ -266,6 +275,7 @@ picture{display:contents}
 <p class="a ctr script nw" style="top: calc(var(--u)*6088); font-size: calc(var(--u)*35); line-height: normal; color: #ffffff; left: 0; position: absolute">Joel &amp; Sharon</p>
 <p class="a ctr nw" style="top: calc(var(--u)*6143); font-size: calc(var(--u)*10); line-height: 1; left: 0; position: absolute">1<sup>st</sup> February 2027</p>
 
+</div>
 </div>
 <div class="page desk" style="width: 100%; overflow: hidden; background: #1f4230; font-family: 'Libre Baskerville', Georgia, serif; color: #faf7f0">
 
@@ -357,6 +367,18 @@ picture{display:contents}
 </div>
 </div>
 </div>
+<div style="margin-top: 60px">
+<div role="radiogroup" aria-labelledby="desktop-side">
+<p id="desktop-side" class="cap">Whose side are you from?</p>
+<div class="two" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 80px">
+<label class="row"><input class="sr" type="radio" name="desktop-side" value="Joel" data-checked="sideJoel" data-on="setSide"><span class="ent">Joel’s side</span><span class="mark"><svg width="11" height="9" viewBox="0 0 11 9" aria-hidden="true"><path d="M1.2 4.6l2.8 2.8L9.8 1.2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></label>
+<label class="row"><input class="sr" type="radio" name="desktop-side" value="Sharon" data-checked="sideSharon" data-on="setSide"><span class="ent">Sharon’s side</span><span class="mark"><svg width="11" height="9" viewBox="0 0 11 9" aria-hidden="true"><path d="M1.2 4.6l2.8 2.8L9.8 1.2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></label>
+</div>
+</div>
+<div data-if="sideWarn" hidden>
+<p class="err" role="alert">Please choose Joel’s side or Sharon’s side.</p>
+</div>
+</div>
 <div class="two" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px 80px; margin-top: 60px">
 <div>
 <p class="cap" style="margin-top: 0">Will you join us?</p>
@@ -444,7 +466,7 @@ picture{display:contents}
   var RSVP_URL = 'https://script.google.com/macros/s/AKfycby_VO8XaeGD_T7IY1bG-_4DEsfA5v9291LTf4m_DD3LssTvmjVdD2KxS7df9HuVRtI/exec';
   var WEDDING = Date.parse('2027-02-01T16:15:00+05:30');
   var id = 'r' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
-  var st = { name: '', phone: '', phoneWarn: false, wedding: true, reception: true, declined: false, guests: 1, veg: 0, warn: false, nameWarn: false, sending: false, sent: false, failed: false };
+  var st = { name: '', phone: '', phoneWarn: false, side: '', sideWarn: false, wedding: true, reception: true, declined: false, guests: 1, veg: 0, warn: false, nameWarn: false, sending: false, sent: false, failed: false };
   var all = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
 
   // Visit counting (Google Analytics). Never sends names; does nothing outside the real site.
@@ -477,6 +499,7 @@ picture{display:contents}
   var act = {
     setName: function (e) { st.name = e.target.value; st.nameWarn = false; },
     setPhone: function (e) { st.phone = e.target.value; st.phoneWarn = false; },
+    setSide: function (e) { st.side = e.target.value; st.sideWarn = false; },
     toggleWedding: function () { toggle('wedding'); },
     toggleReception: function () { toggle('reception'); },
     toggleDeclined: function () { st.warn = false; st.declined = !st.declined; st.wedding = st.reception = true; },
@@ -511,9 +534,14 @@ picture{display:contents}
       focusBox(e, 'input[name=whatsapp]');
       return;
     }
+    if (!st.side) {
+      st.sideWarn = true; draw();
+      focusBox(e, 'input[type=radio]');
+      return;
+    }
     var no = st.declined, guests = no ? 0 : st.guests, veg = no ? 0 : st.veg;
     var body = new URLSearchParams({
-      id: id, name: name, whatsapp: phone, coming: no ? 'No' : 'Yes',
+      id: id, name: name, whatsapp: phone, side: st.side, coming: no ? 'No' : 'Yes',
       ceremony: !no && st.wedding ? 'Yes' : 'No', reception: !no && st.reception ? 'Yes' : 'No',
       guests: guests, vegetarian: veg
     });
@@ -533,6 +561,7 @@ picture{display:contents}
     var s = Math.floor(Math.max(0, WEDDING - Date.now()) / 1000), p = function (n) { return String(n).padStart(2, '0'); };
     return {
       wedding: !st.declined && st.wedding, reception: !st.declined && st.reception, declined: st.declined, coming: !st.declined,
+      sideJoel: st.side === 'Joel', sideSharon: st.side === 'Sharon', sideWarn: st.sideWarn,
       warn: st.warn, nameWarn: st.nameWarn, phoneWarn: st.phoneWarn && !st.declined, sent: st.sent, notSent: !st.sent, sending: st.sending, failed: st.failed,
       buttonLabel: st.sending ? 'Sending…' : 'Send my RSVP', firstName: st.name.trim().split(/\s+/)[0],
       guests: st.guests, veg: st.veg,
@@ -550,7 +579,7 @@ picture{display:contents}
     phones.forEach(function (n) { if (n.value !== st.phone) n.value = st.phone; });
   }
   all('[data-on]').forEach(function (n) {
-    n.addEventListener(n.tagName === 'INPUT' ? (n.type === 'checkbox' ? 'change' : 'input') : 'click', function (e) { act[n.dataset.on](e); draw(); });
+    n.addEventListener(n.tagName === 'INPUT' ? (n.type === 'checkbox' || n.type === 'radio' ? 'change' : 'input') : 'click', function (e) { act[n.dataset.on](e); draw(); });
   });
   all('form').forEach(function (f) { f.removeAttribute('onsubmit'); f.addEventListener('submit', function (e) { e.preventDefault(); submit(e); }); });
   // How long the first screen took on this guest's connection, in three simple groups.
