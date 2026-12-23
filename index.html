@@ -566,8 +566,17 @@ picture{display:contents}
       if (!n.complete) { n.addEventListener('load', next, { once: true }); n.addEventListener('error', next, { once: true }); n.loading = 'eager'; } else { next(); }
     }());
   });
+  // joelandsharon.com/#rsvp opens at the RSVP.
+  function toRsvp() {
+    var h = location.hash === '#rsvp' && all('h2').filter(function (n) { return n.textContent.trim() === 'RSVP' && n.offsetWidth; })[0];
+    if (h) window.scrollTo(0, h.getBoundingClientRect().top + window.scrollY - 40);
+    return window.scrollY;
+  }
+  window.addEventListener('hashchange', toRsvp);
   draw();
   setInterval(draw, 1000);
+  var at = toRsvp();
+  window.addEventListener('load', function () { if (location.hash === '#rsvp' && Math.abs(window.scrollY - at) < 5) toRsvp(); });
 }());
 
 </script>
