@@ -167,7 +167,7 @@ h1[tabindex]:focus{outline:none}
 <h2 class="sc" style="color: #faf7f0">One Thing From You</h2>
 <p style="text-wrap: pretty">Please send us your travel details by <span style="white-space: nowrap; border-bottom: 1px solid #d6c3a3">10 January 2027</span>, so your room and meals are ready when you arrive.</p>
 <a class="pill iv" style="margin-top: 14px" href="#travel">Send travel details</a>
-<p style="font-size: 14px; color: #d5dacd">Haven’t RSVP’d yet? <a class="ln" style="font-size: 14px; color: #f2eee4" href="/">Please RSVP first</a></p>
+<p style="font-size: 14px; color: #d5dacd">Haven’t RSVP’d yet? <a class="ln" style="font-size: 14px; color: #f2eee4" href="/#rsvp">Please RSVP first</a></p>
 </section>
 
 <section class="three" style="padding: 64px 32px; display: flex; flex-direction: column; gap: 32px">
@@ -175,7 +175,7 @@ h1[tabindex]:focus{outline:none}
 <div class="days">
 <div style="display: flex; gap: 22px; padding: 24px 0; border-top: 1px solid #cdbb9c">
 <div style="flex: none; width: 54px; text-align: center"><p style="font-size: 38px; line-height: 1; color: #1f4230">31</p><p class="lab" style="margin-top: 8px; letter-spacing: .1em; text-indent: .1em">Jan</p></div>
-<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px"><p class="lab" style="margin-bottom: -4px">Sunday</p><h3 class="sub" style="color: #1f4230">Arrive</h3><p class="sm">Check-in from 2 PM</p><p class="sm" style="margin-top: 4px; font-style: italic; color: #6d5442">Dinner at OMAH</p></div>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px"><p class="lab" style="margin-bottom: -4px">Sunday</p><h3 class="sub" style="color: #1f4230">Arrive</h3><p class="sm">Check-in from 2 PM</p><p class="sm" style="margin-top: 4px; font-style: italic; color: #6d5442">Lunch and dinner at OMAH</p></div>
 </div>
 <div style="display: flex; gap: 22px; padding: 24px 0; border-top: 1px solid #cdbb9c">
 <div style="flex: none; width: 54px; text-align: center"><p style="font-size: 38px; line-height: 1; color: #6c171e">1</p><p class="lab" style="margin-top: 8px; letter-spacing: .1em; text-indent: .1em">Feb</p></div>
@@ -187,6 +187,7 @@ h1[tabindex]:focus{outline:none}
 </div>
 </div>
 <div style="display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center">
+<p class="sm" style="text-wrap: pretty">Arriving earlier or leaving later? Just add your timings in the travel details, and we’ll get in touch about your stay and meals.</p>
 <p class="sm" style="font-size: 14px; text-wrap: pretty">Vehicle and reception times will be added here closer to the wedding. Meals are cooked fresh to count, so we’ll ask beforehand which ones you’d like.</p>
 <a class="pill" href="https://maps.google.com/maps?cid=12402740681246564677" target="_blank" rel="noopener">Venue on map</a>
 </div>
@@ -312,6 +313,10 @@ h1[tabindex]:focus{outline:none}
     day: function (l, k) { var d = iso(l, k); return !d || d < '2027-01-01' || d > '2027-03-31'; },
     order: function (b) { var a = iso(b.arr, 'arr'), d = iso(b.dep, 'dep'); return !!(a && d && d < a); }
   };
+  // Check-in is 2 PM on 31 January and check-out is 12 PM on 2 February. Outside that, the family gets in touch.
+  var early = function (b) { var l = b.arr, d = iso(l, 'arr'), t = l.mode && l.mode !== 'Not booked' ? l.time : ''; return !!d && (d < '2027-01-31' || (d === '2027-01-31' && !!t && t < '14:00')); };
+  var late = function (b) { var l = b.dep, d = iso(l, 'dep'), t = l.mode && l.mode !== 'Not booked' ? l.time : ''; return !!d && (d > '2027-02-02' || (d === '2027-02-02' && !!t && t > '12:00')); };
+  var touch = function (k, i) { var on = (k === 'arr' ? early : late)(s.blocks[i]); return '<p class="hint" role="status" data-touch="' + k + ':' + i + '" style="margin-top: 0"' + (on ? '' : ' hidden') + '>' + (k === 'arr' ? 'That’s before check-in at 2 PM on 31 January.' : 'That’s after check-out at 12 PM on 2 February.') + ' No problem, we’ll get in touch about your stay and meals.</p>'; };
   var ok = function (n) {
     if (n === 1) return !s.people.some(function (p) { return bad.name(p) || bad.food(p); }) && !bad.phone();
     if (n === 2) return !s.blocks.some(function (b, i) { return bad.who(b, i) || bad.day(b.arr, 'arr') || bad.day(b.dep, 'dep') || bad.order(b); });
@@ -341,7 +346,7 @@ h1[tabindex]:focus{outline:none}
       (k === 'dep' ? err(tried && !bad.day(l, k) && bad.order(b), 'Please check the days. This is before you arrive.') : '') + '</div>' +
       opts('How, ' + title, MODES.map(function (m) { return [m, l.mode === m, 'mode:' + i + ':' + k + ':' + m]; })) +
       (hasNo(l) || l.mode === 'Road' ? '<div style="display: grid; grid-template-columns: ' + (hasNo(l) ? 'repeat(2, minmax(0, 1fr))' : 'minmax(0, 1fr)') + '; gap: 24px; align-items: end"><label class="f-l">Time' + input(at + 'time', 'time', l.time) + '</label>' +
-        (hasNo(l) ? '<label class="f-l">' + l.mode + ' no.' + input(at + 'no', 'text', l.no, 'maxlength="30" autocomplete="off" autocapitalize="characters"') + '</label>' : '') + '</div>' : '') + '</div>';
+        (hasNo(l) ? '<label class="f-l">' + l.mode + ' no.' + input(at + 'no', 'text', l.no, 'maxlength="30" autocomplete="off" autocapitalize="characters"') + '</label>' : '') + '</div>' : '') + touch(k, i) + '</div>';
   }
   function step2() {
     var t = taken(), many = s.blocks.length > 1;
@@ -366,7 +371,7 @@ h1[tabindex]:focus{outline:none}
   }
   function thanks() {
     return '<div role="status" style="padding-top: 36px; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center"><img src="rose.webp" alt="" style="width: 100px; height: 171px"><h1 class="fh" tabindex="-1">Thank You</h1><p style="text-wrap: balance">We have your travel details. We can’t wait to see you in Pune.</p></div>' +
-      '<div style="border-top: 1px solid #cdbb9c; border-bottom: 1px solid #cdbb9c; padding: 24px 0; display: flex; flex-direction: column; gap: 8px; text-align: center"><p class="lab">What happens next</p><p class="sm">We’ll ask which meals you’d like.</p><p class="sm">We’ll send you your room number.</p></div>' +
+      '<div style="border-top: 1px solid #cdbb9c; border-bottom: 1px solid #cdbb9c; padding: 24px 0; display: flex; flex-direction: column; gap: 8px; text-align: center"><p class="lab">What happens next</p>' + (s.blocks.some(function (b) { return early(b) || late(b); }) ? '<p class="sm">We’ll get in touch about your timings.</p>' : '') + '<p class="sm">We’ll ask which meals you’d like.</p><p class="sm">We’ll send you your room number.</p></div>' +
       '<div style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">' + btn('pill', 'home', 'Back to Your Stay') + '<p class="sm" style="font-size: 14px">Plans changed? <a class="ln" style="font-size: 14px" href="https://wa.me/919031001927" target="_blank" rel="noopener">Message us</a></p></div>';
   }
 
@@ -415,6 +420,7 @@ h1[tabindex]:focus{outline:none}
     var f = e.target.getAttribute('data-f'); if (!f) return;
     var path = f.split('.'), last = path.pop(), o = path.reduce(function (a, k) { return a[k]; }, s);
     o[last] = e.target.value; keep();
+    Array.prototype.forEach.call(box.querySelectorAll('[data-touch]'), function (n) { var a = n.getAttribute('data-touch').split(':'), b = s.blocks[a[1]]; n.hidden = !(a[0] === 'arr' ? early(b) : late(b)); });
   });
   box.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); e.target.blur(); } });
   box.addEventListener('click', function (e) {
