@@ -105,6 +105,8 @@ textarea.f-i{height:auto;min-height:72px;resize:vertical}
 .fm{padding:44px 32px 56px;display:flex;flex-direction:column;gap:40px}
 .ln2{border-top:1px solid rgba(214,195,163,.38);padding-top:18px}
 .rw{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.fm p,.fm .opt{overflow-wrap:anywhere;min-width:0}.rw .f-x{flex:none}.f-l.ln2{white-space:normal}
+@media (max-width:300px){.pill{padding:0 12px;min-width:0;letter-spacing:.1em}}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .q{font-size:15px;color:#d5dacd}
 .pill:disabled{opacity:.7;cursor:default}
@@ -307,7 +309,7 @@ h1[tabindex]:focus{outline:none}
     name: function (p) { return !tidy(p.name); }, food: function (p) { return !p.food; },
     phone: function () { return phoneDigits(s.phone).length < 10; },
     who: function (b, i) { return i > 0 && !(b.who || []).length; },
-    day: function (l, k) { return !iso(l, k); },
+    day: function (l, k) { var d = iso(l, k); return !d || d < '2027-01-01' || d > '2027-03-31'; },
     order: function (b) { var a = iso(b.arr, 'arr'), d = iso(b.dep, 'dep'); return !!(a && d && d < a); }
   };
   var ok = function (n) {
@@ -335,8 +337,8 @@ h1[tabindex]:focus{outline:none}
     var l = b[k], at = 'blocks.' + i + '.' + k + '.';
     return '<div style="display: flex; flex-direction: column; gap: 18px"><h2 class="sub" style="color: #faf7f0">' + title + '</h2><div>' +
       opts('Day, ' + title, DAYS[k].map(function (d) { return [d[1], l.day === d[0], 'day:' + i + ':' + k + ':' + d[0]]; })) +
-      (l.day === 'x' ? '<label class="f-l" style="margin-top: 18px">Date' + input(at + 'date', 'date', l.date, 'min="2027-01-15" max="2027-02-28"') + '</label>' : '') + err(tried && bad.day(l, k), ask) +
-      (k === 'dep' ? err(tried && bad.order(b), 'Please check the days. This is before you arrive.') : '') + '</div>' +
+      (l.day === 'x' ? '<label class="f-l" style="margin-top: 18px">Date' + input(at + 'date', 'date', l.date, 'min="2027-01-15" max="2027-02-28"') + '</label>' : '') + err(tried && bad.day(l, k), l.day === 'x' && l.date ? 'Please check the date and year.' : ask) +
+      (k === 'dep' ? err(tried && !bad.day(l, k) && bad.order(b), 'Please check the days. This is before you arrive.') : '') + '</div>' +
       opts('How, ' + title, MODES.map(function (m) { return [m, l.mode === m, 'mode:' + i + ':' + k + ':' + m]; })) +
       (hasNo(l) || l.mode === 'Road' ? '<div style="display: grid; grid-template-columns: ' + (hasNo(l) ? 'repeat(2, minmax(0, 1fr))' : 'minmax(0, 1fr)') + '; gap: 24px; align-items: end"><label class="f-l">Time' + input(at + 'time', 'time', l.time) + '</label>' +
         (hasNo(l) ? '<label class="f-l">' + l.mode + ' no.' + input(at + 'no', 'text', l.no, 'maxlength="30" autocomplete="off" autocapitalize="characters"') + '</label>' : '') + '</div>' : '') + '</div>';
