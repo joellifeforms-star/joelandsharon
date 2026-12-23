@@ -514,7 +514,7 @@ picture{display:contents}
     var no = st.declined, guests = no ? 0 : st.guests, veg = no ? 0 : st.veg;
     var body = new URLSearchParams({
       id: id, name: name, whatsapp: phone, coming: no ? 'No' : 'Yes',
-      wedding: !no && st.wedding ? 'Yes' : 'No', reception: !no && st.reception ? 'Yes' : 'No',
+      ceremony: !no && st.wedding ? 'Yes' : 'No', reception: !no && st.reception ? 'Yes' : 'No',
       guests: guests, vegetarian: veg
     });
     st.sending = true; st.failed = st.warn = false; draw();
