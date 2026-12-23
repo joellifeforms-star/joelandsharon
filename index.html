@@ -74,6 +74,7 @@ picture{display:contents}
 .phone .st{width:calc(var(--u)*44);height:calc(var(--u)*48);padding:0;border:0;background:transparent;color:#d6c3a3;display:flex;align-items:center;justify-content:center}
 .phone .n{width:calc(var(--u)*24);text-align:center;font-size:calc(var(--u)*19);line-height:1;color:#faf7f0}
 .phone .go{display:block;width:calc(var(--u)*208);height:calc(var(--u)*46);margin:calc(var(--u)*52) auto 0;padding:0;border:0;border-radius:calc(var(--u)*23);background:#f2eee4;color:#1f4230;font-size:calc(var(--u)*10.5);font-weight:400;letter-spacing:.2em;text-indent:.2em;text-transform:uppercase}
+.phone .hint{margin:calc(var(--u)*9) 0 0;font-size:calc(var(--u)*10.5);font-style:italic;line-height:1.5;color:#c9cfc2}
 .phone .err{margin:calc(var(--u)*10) 0 0;font-size:calc(var(--u)*11.5);font-style:italic;line-height:1.5;color:#f2eee4}
 .desk a{color:#faf7f0}
 .desk a:hover{color:#f2eee4}
@@ -108,6 +109,7 @@ picture{display:contents}
 .desk .st{width:44px;height:48px;padding:0;border:0;background:transparent;color:#d6c3a3;display:flex;align-items:center;justify-content:center}
 .desk .n{width:32px;text-align:center;font-size:22px;line-height:1;color:#faf7f0}
 .desk .go{display:block;width:248px;height:54px;margin:72px auto 0;padding:0;border:0;border-radius:27px;background:#f2eee4;color:#1f4230;font-size:12.5px;font-weight:400;letter-spacing:.2em;text-indent:.2em;text-transform:uppercase}
+.desk .hint{margin:12px 0 0;font-size:15px;font-style:italic;line-height:1.5;color:#c9cfc2}
 .desk .err{margin:12px 0 0;font-size:15px;font-style:italic;line-height:1.5;color:#f2eee4}
 @container (max-width:1040px){.desk .names{left:50%!important;transform:translateX(-50%)}
 .desk .two{grid-template-columns:minmax(0,1fr)!important}
@@ -123,7 +125,7 @@ picture{display:contents}
 </head>
 <body>
 <main>
-<div class="phone" style="position: relative; width: calc(var(--u)*360); height: calc(var(--u)*5635); overflow: hidden; background: #1f4230; font-family: 'Libre Baskerville', Georgia, serif; color: #faf7f0">
+<div class="phone" style="position: relative; width: calc(var(--u)*360); height: calc(var(--u)*5759); overflow: hidden; background: #1f4230; font-family: 'Libre Baskerville', Georgia, serif; color: #faf7f0">
 
 <picture><source media="(min-width:700px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACw="><source type="image/avif" srcset="garden-phone.avif"><img fetchpriority="high" class="a" src="garden-phone.webp" alt="" style="background: url(data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAABQBQCdASoUACwAPu1ssFEppaSipWsxMB2JROACaYCWW1N7HuGFRrQUjhLRAohTbmlh19AA/vSUyXHyl1/HA8CLVyd7IcLui1hL8RdzAPduGf+VvVEBjLVmxu5Jmau5dhWiggVZaWQblJMabNFacs78NCGEhxqAuLlUdgcUCoi4AN9jaV5GSFTSTQhTI1h070k/+JhnNeQ1Pp1pSPLj9hMn13DioTHClKguDlIoI+QFKXwuFTSACd2pGhrKGfR8AAA=) 50% 50% / cover; position: absolute; left: 0; top: 0; width: calc(var(--u)*360); height: calc(var(--u)*800); object-fit: cover"></picture>
 <picture><source media="(min-width:700px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACw="><source type="image/avif" srcset="envelope-phone.avif"><img fetchpriority="high" class="a" src="envelope-phone.webp" alt="" style="left: calc(var(--u)*70.5); top: calc(var(--u)*267); width: calc(var(--u)*219); height: calc(var(--u)*266); filter: brightness(0.94) contrast(0.9) sepia(0.08); position: absolute; object-fit: cover; object-position: 50% 0%"></picture>
@@ -140,15 +142,15 @@ picture{display:contents}
 
 <picture><source type="image/avif" srcset="hills-phone.avif"><img loading="lazy" decoding="async" class="a" src="hills-phone.webp" alt="" style="background: url(data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADQBACdASoUACAAPtlgo02oJiMiN/qoAQAbCWUAyJgilG7Un8sATaQvMVcABzHBMAD+i7npyZ3jObNd++waymeLibWRSUheVpEqpe7VB1zaviO4HSRpzTRKree1P/b/RNAsNaNW7egYTRAUA6mHCiRDprgAAA==) 50% 50% / cover; left: calc(var(--u)*-1); top: calc(var(--u)*1825); width: calc(var(--u)*362); height: calc(var(--u)*702); object-fit: cover; clip-path: inset(calc(var(--u)*2) 0 0 0); position: absolute"></picture>
 <picture><source type="image/avif" srcset="lace-phone.avif"><img loading="lazy" decoding="async" class="a" src="lace-phone.webp" alt="" style="left: calc(var(--u)*8.62); top: calc(var(--u)*1933.16); width: calc(var(--u)*343.82); height: calc(var(--u)*488.73); position: absolute"></picture>
-<p class="a ctr caps nw b" style="top: calc(var(--u)*2040); font-size: calc(var(--u)*8); line-height: 1; color: #1f4230; left: 0; position: absolute">By the Grace of God</p>
-<p class="a" style="left: calc(var(--u)*108.06); top: calc(var(--u)*2075.75); width: calc(var(--u)*143.87); font-size: calc(var(--u)*10); line-height: 1.6; text-align: center; color: #1f4230; position: absolute">S/o Mr. Alex Behanan &amp; Mrs. Ancy Alex</p>
-<p class="a ctr script nw" style="top: calc(var(--u)*2114.5); font-size: calc(var(--u)*32); color: #1f4230; left: 0; position: absolute">Joel Alex</p>
-<p class="a ctr caps nw" style="top: calc(var(--u)*2153.5); font-size: calc(var(--u)*8); line-height: 1; color: #1f4230; left: 0; position: absolute">weds</p>
-<p class="a ctr script nw" style="top: calc(var(--u)*2163.5); font-size: calc(var(--u)*32); color: #1f4230; left: 0; position: absolute">Sharon Anna Mathew</p>
-<p class="a" style="left: calc(var(--u)*106.27); top: calc(var(--u)*2202.25); width: calc(var(--u)*147.46); font-size: calc(var(--u)*10); line-height: 1.6; text-align: center; color: #1f4230; position: absolute">D/o Mr. Sujit Mathew &amp; Mrs. Maya Mathew</p>
-<p class="a ctr nw" style="top: calc(var(--u)*2259); font-size: calc(var(--u)*10); line-height: 1.2; color: #1f4230; left: 0; position: absolute">Monday, 1<sup>st</sup> February 2027</p>
-<p class="a ctr nw it" style="top: calc(var(--u)*2274); font-size: calc(var(--u)*10); line-height: normal; color: #1f4230; left: 0; position: absolute">At 4:15 PM</p>
-<p class="a ctr nw it" style="top: calc(var(--u)*2303); font-size: calc(var(--u)*8); line-height: 1.35; color: #1f4230; left: 0; position: absolute">Reception time to be added shortly</p>
+<p class="a ctr caps nw b" style="top: calc(var(--u)*2033); font-size: calc(var(--u)*8); line-height: 1; color: #1f4230; left: 0; position: absolute">By the Grace of God</p>
+<p class="a ctr script nw" style="top: calc(var(--u)*2061); font-size: calc(var(--u)*32); color: #1f4230; left: 0; position: absolute">Joel Alex</p>
+<p class="a ctr nw" style="top: calc(var(--u)*2101); font-size: calc(var(--u)*10); line-height: 1.6; color: #1f4230; left: 0; position: absolute">S/o Mr. Alex Behanan &amp;<br>Mrs. Ancy Alex</p>
+<p class="a ctr caps nw" style="top: calc(var(--u)*2151); font-size: calc(var(--u)*8); line-height: 1; color: #1f4230; left: 0; position: absolute">weds</p>
+<p class="a ctr script nw" style="top: calc(var(--u)*2180); font-size: calc(var(--u)*32); color: #1f4230; left: 0; position: absolute">Sharon Anna Mathew</p>
+<p class="a ctr nw" style="top: calc(var(--u)*2220); font-size: calc(var(--u)*10); line-height: 1.6; color: #1f4230; left: 0; position: absolute">D/o Mr. Sujit Mathew &amp;<br>Mrs. Maya Mathew</p>
+<p class="a ctr nw" style="top: calc(var(--u)*2273); font-size: calc(var(--u)*10); line-height: 1.2; color: #1f4230; left: 0; position: absolute">Monday, 1<sup>st</sup> February 2027</p>
+<p class="a ctr nw it" style="top: calc(var(--u)*2288); font-size: calc(var(--u)*10); line-height: normal; color: #1f4230; left: 0; position: absolute">At 4:15 PM</p>
+<p class="a ctr nw it" style="top: calc(var(--u)*2313); font-size: calc(var(--u)*8); line-height: 1.35; color: #1f4230; left: 0; position: absolute">Reception time to be added shortly</p>
 <p class="a ctr nw it" style="top: calc(var(--u)*2435); font-size: calc(var(--u)*10); line-height: 1.6; color: #faf7f0; left: 0; position: absolute">With love from</p>
 <p class="a ctr nw" style="top: calc(var(--u)*2455); font-size: calc(var(--u)*10); line-height: 1.6; color: #faf7f0; left: 0; position: absolute">Joanna Alex, sister of the groom<br>Aaron Mathew, brother of the bride</p>
 
@@ -165,7 +167,7 @@ picture{display:contents}
 <img loading="lazy" decoding="async" class="a" src="colours.svg" alt="Guest colours: dusty blue, clay, thicket, olive, capers, chartreuse, mustard, burnt orange, terracotta, wood brown, taupe, warm blush, dusty mauve, plum and aubergine" style="left: calc(var(--u)*68); top: calc(var(--u)*3013); width: calc(var(--u)*224); height: calc(var(--u)*321); object-fit: cover; object-position: 65.3031% 93.7469%; position: absolute">
 <p class="a it" style="left: calc(var(--u)*71.75); top: calc(var(--u)*3364); width: calc(var(--u)*216.5); font-size: calc(var(--u)*10); line-height: 1.55; text-align: center; color: var(--forestgreen, #1f4230); position: absolute">Your presence is the only gift we need, so we kindly ask for no bouquets or gifts.</p>
 
-<div style="position: absolute; box-sizing: border-box; left: 0; top: calc(var(--u)*3438); z-index: 1; width: calc(var(--u)*360); height: calc(var(--u)*840); padding-top: calc(var(--u)*56)">
+<div style="position: absolute; box-sizing: border-box; left: 0; top: calc(var(--u)*3438); z-index: 1; width: calc(var(--u)*360); height: calc(var(--u)*964); padding-top: calc(var(--u)*56)">
 <h2 style="margin: 0; font-family: 'Libre Baskerville', Georgia, serif; font-size: calc(var(--u)*28); font-weight: 400; line-height: 1.25; letter-spacing: calc(var(--u)*8); text-indent: calc(var(--u)*8); text-align: center; color: #fcf7ef">RSVP</h2>
 <p style="margin: calc(var(--u)*14) auto 0; width: calc(var(--u)*216); font-size: calc(var(--u)*10); font-style: italic; line-height: 1.55; text-align: center; text-wrap: balance; color: #f2eee4">Kindly reply by <span style="white-space: nowrap">15<sup>th</sup> January 2027</span>, so we can make the right arrangements and host everyone well.</p>
 <div data-if="notSent">
@@ -174,6 +176,12 @@ picture{display:contents}
 <input id="v2-name" name="name" class="name" type="text" autocomplete="name" placeholder="First and last name" data-on="setName">
 <div data-if="nameWarn" hidden>
 <p class="err" role="alert">Please enter your full name.</p>
+</div>
+<label for="v2-whatsapp" class="cap" style="margin-top: calc(var(--u)*33)">WhatsApp number</label>
+<input id="v2-whatsapp" name="whatsapp" class="name" type="tel" autocomplete="tel" placeholder="10-digit number" aria-describedby="v2-whatsapp-hint" data-on="setPhone">
+<p id="v2-whatsapp-hint" class="hint">Outside India? Please add your country code.</p>
+<div data-if="phoneWarn" hidden>
+<p class="err" role="alert">Please enter your full WhatsApp number.</p>
 </div>
 <p class="cap" style="margin-top: calc(var(--u)*44)">Will you join us?</p>
 <label class="row"><input class="sr" type="checkbox" name="wedding" data-checked="wedding" data-on="toggleWedding"><span class="ent">The Wedding</span><span class="mark"><svg style="width:calc(var(--u)*11);height:calc(var(--u)*9)" viewBox="0 0 11 9" aria-hidden="true"><path d="M1.2 4.6l2.8 2.8L9.8 1.2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></label>
@@ -209,43 +217,43 @@ picture{display:contents}
 </div>
 </div>
 
-<div class="a" style="left: 0; top: calc(var(--u)*4278); width: calc(var(--u)*360); height: calc(var(--u)*231.94); position: absolute; background-color: var(--forestgreen, #1f4230)"></div>
-<h2 class="a ctr script nw" style="top: calc(var(--u)*4327); font-size: calc(var(--u)*35); color: #f2eee4; left: 0; position: absolute">The Days Until Forever</h2>
-<div class="box" style="left: calc(var(--u)*42); top: calc(var(--u)*4376); position: absolute"></div><div class="box" style="left: calc(var(--u)*112.7); top: calc(var(--u)*4376); position: absolute"></div><div class="box" style="left: calc(var(--u)*183.4); top: calc(var(--u)*4376); position: absolute"></div><div class="box" style="left: calc(var(--u)*254.1); top: calc(var(--u)*4376); position: absolute"></div>
-<p class="num" style="left: calc(var(--u)*42); margin: 0; font-weight: 700; font-family: &quot;Instrument Sans&quot;; top: calc(var(--u)*4382); position: absolute"><span data-t="days"></span></p>
-<p class="num" style="left: calc(var(--u)*112.7); margin: 0; font-weight: 700; font-family: &quot;Instrument Sans&quot;; top: calc(var(--u)*4382); position: absolute"><span data-t="hours"></span></p>
-<p class="num" style="left: calc(var(--u)*183.4); margin: 0; font-weight: 700; font-family: &quot;Instrument Sans&quot;; top: calc(var(--u)*4382); position: absolute"><span data-t="minutes"></span></p>
-<p class="num" style="left: calc(var(--u)*254.1); margin: 0; font-weight: 700; font-family: &quot;Instrument Sans&quot;; top: calc(var(--u)*4382); position: absolute"><span data-t="seconds"></span></p>
-<p class="unit" style="left: calc(var(--u)*42); margin: 0; top: calc(var(--u)*4417); position: absolute">Days</p>
-<p class="unit" style="left: calc(var(--u)*112.7); margin: 0; top: calc(var(--u)*4417); position: absolute">Hours</p>
-<p class="unit" style="left: calc(var(--u)*183.4); margin: 0; top: calc(var(--u)*4417); position: absolute">Minutes</p>
-<p class="unit" style="left: calc(var(--u)*254.1); margin: 0; top: calc(var(--u)*4417); position: absolute">Seconds</p>
-<p class="a ctr nw" style="top: calc(var(--u)*4449); font-size: calc(var(--u)*10); line-height: normal; color: #f2eee4; left: 0; position: absolute">Until 1<sup>st</sup> February</p>
+<div class="a" style="left: 0; top: calc(var(--u)*4402); width: calc(var(--u)*360); height: calc(var(--u)*231.94); position: absolute; background-color: var(--forestgreen, #1f4230)"></div>
+<h2 class="a ctr script nw" style="top: calc(var(--u)*4451); font-size: calc(var(--u)*35); color: #f2eee4; left: 0; position: absolute">The Days Until Forever</h2>
+<div class="box" style="left: calc(var(--u)*42); top: calc(var(--u)*4500); position: absolute"></div><div class="box" style="left: calc(var(--u)*112.7); top: calc(var(--u)*4500); position: absolute"></div><div class="box" style="left: calc(var(--u)*183.4); top: calc(var(--u)*4500); position: absolute"></div><div class="box" style="left: calc(var(--u)*254.1); top: calc(var(--u)*4500); position: absolute"></div>
+<p class="num" style="left: calc(var(--u)*42); margin: 0; font-weight: 700; font-family: &quot;Instrument Sans&quot;; top: calc(var(--u)*4506); position: absolute"><span data-t="days"></span></p>
+<p class="num" style="left: calc(var(--u)*112.7); margin: 0; font-weight: 700; font-family: &quot;Instrument Sans&quot;; top: calc(var(--u)*4506); position: absolute"><span data-t="hours"></span></p>
+<p class="num" style="left: calc(var(--u)*183.4); margin: 0; font-weight: 700; font-family: &quot;Instrument Sans&quot;; top: calc(var(--u)*4506); position: absolute"><span data-t="minutes"></span></p>
+<p class="num" style="left: calc(var(--u)*254.1); margin: 0; font-weight: 700; font-family: &quot;Instrument Sans&quot;; top: calc(var(--u)*4506); position: absolute"><span data-t="seconds"></span></p>
+<p class="unit" style="left: calc(var(--u)*42); margin: 0; top: calc(var(--u)*4541); position: absolute">Days</p>
+<p class="unit" style="left: calc(var(--u)*112.7); margin: 0; top: calc(var(--u)*4541); position: absolute">Hours</p>
+<p class="unit" style="left: calc(var(--u)*183.4); margin: 0; top: calc(var(--u)*4541); position: absolute">Minutes</p>
+<p class="unit" style="left: calc(var(--u)*254.1); margin: 0; top: calc(var(--u)*4541); position: absolute">Seconds</p>
+<p class="a ctr nw" style="top: calc(var(--u)*4573); font-size: calc(var(--u)*10); line-height: normal; color: #f2eee4; left: 0; position: absolute">Until 1<sup>st</sup> February</p>
 
-<div class="a" style="left: 0; top: calc(var(--u)*4510); width: calc(var(--u)*360); height: calc(var(--u)*932); background: #6c171e; position: absolute"></div>
-<p class="a ctr caps nw" style="top: calc(var(--u)*4576); font-size: calc(var(--u)*12); font-weight: 500; line-height: normal; left: 0; position: absolute">Any Questions?</p>
-<h2 class="a ctr script nw" style="top: calc(var(--u)*4605.6); font-size: calc(var(--u)*56); color: #faf7f0; left: 0; position: absolute">Contact Us</h2>
-<p class="a ctr nw it" style="top: calc(var(--u)*4672.8); font-size: calc(var(--u)*12.8); line-height: 1.55; color: #f2eee4; left: 0; position: absolute">Message us on WhatsApp. We’re happy to help.</p>
-<img loading="lazy" decoding="async" class="a" src="ornament-top.svg" alt="" style="left: calc(var(--u)*104); top: calc(var(--u)*4730.4); width: calc(var(--u)*152); height: calc(var(--u)*28.8); position: absolute">
+<div class="a" style="left: 0; top: calc(var(--u)*4634); width: calc(var(--u)*360); height: calc(var(--u)*932); background: #6c171e; position: absolute"></div>
+<p class="a ctr caps nw" style="top: calc(var(--u)*4700); font-size: calc(var(--u)*12); font-weight: 500; line-height: normal; left: 0; position: absolute">Any Questions?</p>
+<h2 class="a ctr script nw" style="top: calc(var(--u)*4729.6); font-size: calc(var(--u)*56); color: #faf7f0; left: 0; position: absolute">Contact Us</h2>
+<p class="a ctr nw it" style="top: calc(var(--u)*4796.8); font-size: calc(var(--u)*12.8); line-height: 1.55; color: #f2eee4; left: 0; position: absolute">Message us on WhatsApp. We’re happy to help.</p>
+<img loading="lazy" decoding="async" class="a" src="ornament-top.svg" alt="" style="left: calc(var(--u)*104); top: calc(var(--u)*4854.4); width: calc(var(--u)*152); height: calc(var(--u)*28.8); position: absolute">
 
-<p class="a ctr caps nw b" style="top: calc(var(--u)*4789.6); font-size: calc(var(--u)*16); line-height: 1; left: 0; position: absolute">Joel’s Side Contact</p>
-<p class="a ctr nw" style="top: calc(var(--u)*4828); font-size: calc(var(--u)*12.8); line-height: 1; left: 0; position: absolute">Mrs. Ancy Alex</p>
-<p class="a ctr nw it" style="top: calc(var(--u)*4845.6); font-size: calc(var(--u)*12.8); line-height: 1.55; color: #f2eee4; left: 0; position: absolute">(Mother of the Groom)</p>
-<p class="a ctr nw" style="top: calc(var(--u)*4874.4); font-size: calc(var(--u)*12.8); line-height: 1; left: 0; position: absolute">+91 99227 07520</p>
-<a class="pill caps nw" href="https://wa.me/919922707520" target="_blank" rel="noopener" style="left: calc(var(--u)*76); top: calc(var(--u)*4919.2); width: calc(var(--u)*208); height: calc(var(--u)*46); border-radius: calc(var(--u)*23); position: absolute; background-color: var(--ivory, #f2eee4); color: var(--merlot, #6c171e)">WhatsApp</a>
+<p class="a ctr caps nw b" style="top: calc(var(--u)*4913.6); font-size: calc(var(--u)*16); line-height: 1; left: 0; position: absolute">Joel’s Side Contact</p>
+<p class="a ctr nw" style="top: calc(var(--u)*4952); font-size: calc(var(--u)*12.8); line-height: 1; left: 0; position: absolute">Mrs. Ancy Alex</p>
+<p class="a ctr nw it" style="top: calc(var(--u)*4969.6); font-size: calc(var(--u)*12.8); line-height: 1.55; color: #f2eee4; left: 0; position: absolute">(Mother of the Groom)</p>
+<p class="a ctr nw" style="top: calc(var(--u)*4998.4); font-size: calc(var(--u)*12.8); line-height: 1; left: 0; position: absolute">+91 99227 07520</p>
+<a class="pill caps nw" href="https://wa.me/919922707520" target="_blank" rel="noopener" style="left: calc(var(--u)*76); top: calc(var(--u)*5043.2); width: calc(var(--u)*208); height: calc(var(--u)*46); border-radius: calc(var(--u)*23); position: absolute; background-color: var(--ivory, #f2eee4); color: var(--merlot, #6c171e)">WhatsApp</a>
 
-<img loading="lazy" decoding="async" class="a" src="ornament-middle.svg" alt="" style="left: calc(var(--u)*99.2); top: calc(var(--u)*5022.8); width: calc(var(--u)*161.6); height: calc(var(--u)*40); position: absolute">
+<img loading="lazy" decoding="async" class="a" src="ornament-middle.svg" alt="" style="left: calc(var(--u)*99.2); top: calc(var(--u)*5146.8); width: calc(var(--u)*161.6); height: calc(var(--u)*40); position: absolute">
 
-<p class="a ctr caps nw b" style="top: calc(var(--u)*5118.8); font-size: calc(var(--u)*16); line-height: 1; left: 0; position: absolute">Sharon’s Side Contact</p>
-<p class="a ctr nw" style="top: calc(var(--u)*5162); font-size: calc(var(--u)*12.8); line-height: 1; left: 0; position: absolute">Mr. Sujit Mathew</p>
-<p class="a ctr nw it" style="top: calc(var(--u)*5179.6); font-size: calc(var(--u)*12.8); line-height: 1.55; color: #f2eee4; left: 0; position: absolute">(Father of the Bride)</p>
-<p class="a ctr nw" style="top: calc(var(--u)*5208.4); font-size: calc(var(--u)*12.8); line-height: 1; left: 0; position: absolute">+91 90310 01927</p>
-<a class="pill caps nw" href="https://wa.me/919031001927" target="_blank" rel="noopener" style="left: calc(var(--u)*76); top: calc(var(--u)*5253.2); width: calc(var(--u)*208); height: calc(var(--u)*46); border-radius: calc(var(--u)*23); position: absolute; background-color: var(--ivory, #f2eee4); color: var(--merlot, #6c171e)">WhatsApp</a>
-<img loading="lazy" decoding="async" class="a" src="ornament-bottom.svg" alt="" style="left: calc(var(--u)*104); top: calc(var(--u)*5331.2); width: calc(var(--u)*152); height: calc(var(--u)*28.8); position: absolute">
+<p class="a ctr caps nw b" style="top: calc(var(--u)*5242.8); font-size: calc(var(--u)*16); line-height: 1; left: 0; position: absolute">Sharon’s Side Contact</p>
+<p class="a ctr nw" style="top: calc(var(--u)*5286); font-size: calc(var(--u)*12.8); line-height: 1; left: 0; position: absolute">Mr. Sujit Mathew</p>
+<p class="a ctr nw it" style="top: calc(var(--u)*5303.6); font-size: calc(var(--u)*12.8); line-height: 1.55; color: #f2eee4; left: 0; position: absolute">(Father of the Bride)</p>
+<p class="a ctr nw" style="top: calc(var(--u)*5332.4); font-size: calc(var(--u)*12.8); line-height: 1; left: 0; position: absolute">+91 90310 01927</p>
+<a class="pill caps nw" href="https://wa.me/919031001927" target="_blank" rel="noopener" style="left: calc(var(--u)*76); top: calc(var(--u)*5377.2); width: calc(var(--u)*208); height: calc(var(--u)*46); border-radius: calc(var(--u)*23); position: absolute; background-color: var(--ivory, #f2eee4); color: var(--merlot, #6c171e)">WhatsApp</a>
+<img loading="lazy" decoding="async" class="a" src="ornament-bottom.svg" alt="" style="left: calc(var(--u)*104); top: calc(var(--u)*5455.2); width: calc(var(--u)*152); height: calc(var(--u)*28.8); position: absolute">
 
-<div class="a" style="left: 0; top: calc(var(--u)*5442); width: calc(var(--u)*360); height: calc(var(--u)*192.84); background: #113526; position: absolute"></div>
-<p class="a ctr script nw" style="top: calc(var(--u)*5510); font-size: calc(var(--u)*35); line-height: normal; color: #ffffff; left: 0; position: absolute">Joel &amp; Sharon</p>
-<p class="a ctr nw" style="top: calc(var(--u)*5565); font-size: calc(var(--u)*10); line-height: 1; left: 0; position: absolute">1<sup>st</sup> February 2027</p>
+<div class="a" style="left: 0; top: calc(var(--u)*5566); width: calc(var(--u)*360); height: calc(var(--u)*192.84); background: #113526; position: absolute"></div>
+<p class="a ctr script nw" style="top: calc(var(--u)*5634); font-size: calc(var(--u)*35); line-height: normal; color: #ffffff; left: 0; position: absolute">Joel &amp; Sharon</p>
+<p class="a ctr nw" style="top: calc(var(--u)*5689); font-size: calc(var(--u)*10); line-height: 1; left: 0; position: absolute">1<sup>st</sup> February 2027</p>
 
 </div>
 <div class="page desk" style="width: 100%; overflow: hidden; background: #1f4230; font-family: 'Libre Baskerville', Georgia, serif; color: #faf7f0">
@@ -274,15 +282,15 @@ picture{display:contents}
 <picture><source type="image/avif" srcset="hills.avif"><img loading="lazy" decoding="async" src="hills.webp" alt="" style="background: url(data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACQBACdASoUACMAPuVeqU2pJSQmMAqpIByJZQDJTCFjXAUwEGuJnlofNX00FCAA/lHZi+laHaL46uuN+RL53DKFW1wMF1ej1mEi0Vk9N+e58C75bizO9+7sSV+ZuqPlrjXrM6Kz7Jug63QD2ShOIAAA) 50% 50% / cover; position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 34%"></picture>
 <div class="lace" style="position: absolute; left: calc(50% - 300px); top: 145px; width: 600px; height: 800px; color: #1f4230">
 <picture><source type="image/avif" srcset="lace.avif"><img loading="lazy" decoding="async" src="lace.webp" alt="" style="position: absolute; left: -23.2px; top: -14.3px; width: 646.4px; height: 828.2px; max-width: none"></picture>
-<p style="position: absolute; left: 0; top: 167.1px; width: 100%; margin: 0; font-size: 13.6px; text-align: center; white-space: nowrap; line-height: 1; font-weight: 700; text-transform: uppercase">By the Grace of God</p>
-<p style="position: absolute; left: 0; top: 227.9px; width: 100%; margin: 0; font-size: 17.0px; text-align: center; white-space: nowrap; line-height: 1.6">S/o Mr. Alex Behanan &amp;<br>Mrs. Ancy Alex</p>
-<p style="position: absolute; left: 0; top: 293.8px; width: 100%; margin: 0; font-size: 54.4px; text-align: center; white-space: nowrap; font-family: 'TC Hamilton Arc Script', cursive; line-height: 1">Joel Alex</p>
-<p style="position: absolute; left: 0; top: 360.1px; width: 100%; margin: 0; font-size: 13.6px; text-align: center; white-space: nowrap; line-height: 1; text-transform: uppercase">weds</p>
-<p style="position: absolute; left: 0; top: 377.1px; width: 100%; margin: 0; font-size: 54.4px; text-align: center; white-space: nowrap; font-family: 'TC Hamilton Arc Script', cursive; line-height: 1">Sharon Anna Mathew</p>
-<p style="position: absolute; left: 0; top: 442.9px; width: 100%; margin: 0; font-size: 17.0px; text-align: center; white-space: nowrap; line-height: 1.6">D/o Mr. Sujit Mathew &amp;<br>Mrs. Maya Mathew</p>
-<p style="position: absolute; left: 0; top: 539.4px; width: 100%; margin: 0; font-size: 17.0px; text-align: center; white-space: nowrap; line-height: 1.2">Monday, 1<sup>st</sup> February 2027</p>
-<p style="position: absolute; left: 0; top: 564.9px; width: 100%; margin: 0; font-size: 17.0px; text-align: center; white-space: nowrap; line-height: 1.24; font-style: italic">At 4:15 PM</p>
-<p style="position: absolute; left: 0; top: 614.2px; width: 100%; margin: 0; font-size: 13.6px; text-align: center; white-space: nowrap; line-height: 1.35; font-style: italic">Reception time to be added shortly</p>
+<p style="position: absolute; left: 0; top: 155.2px; width: 100%; margin: 0; text-align: center; white-space: nowrap; font-size: 13.6px; line-height: 1; font-weight: 700; text-transform: uppercase">By the Grace of God</p>
+<p style="position: absolute; left: 0; top: 202.8px; width: 100%; margin: 0; text-align: center; white-space: nowrap; font-size: 54.4px; font-family: 'TC Hamilton Arc Script', cursive; line-height: 1">Joel Alex</p>
+<p style="position: absolute; left: 0; top: 270.8px; width: 100%; margin: 0; text-align: center; white-space: nowrap; font-size: 17px; line-height: 1.6">S/o Mr. Alex Behanan &amp;<br>Mrs. Ancy Alex</p>
+<p style="position: absolute; left: 0; top: 355.8px; width: 100%; margin: 0; text-align: center; white-space: nowrap; font-size: 13.6px; line-height: 1; text-transform: uppercase">weds</p>
+<p style="position: absolute; left: 0; top: 405.1px; width: 100%; margin: 0; text-align: center; white-space: nowrap; font-size: 54.4px; font-family: 'TC Hamilton Arc Script', cursive; line-height: 1">Sharon Anna Mathew</p>
+<p style="position: absolute; left: 0; top: 473.1px; width: 100%; margin: 0; text-align: center; white-space: nowrap; font-size: 17px; line-height: 1.6">D/o Mr. Sujit Mathew &amp;<br>Mrs. Maya Mathew</p>
+<p style="position: absolute; left: 0; top: 563.2px; width: 100%; margin: 0; text-align: center; white-space: nowrap; font-size: 17px; line-height: 1.2">Monday, 1<sup>st</sup> February 2027</p>
+<p style="position: absolute; left: 0; top: 588.7px; width: 100%; margin: 0; text-align: center; white-space: nowrap; font-size: 17px; line-height: 1.24; font-style: italic">At 4:15 PM</p>
+<p style="position: absolute; left: 0; top: 631.2px; width: 100%; margin: 0; text-align: center; white-space: nowrap; font-size: 13.6px; line-height: 1.35; font-style: italic">Reception time to be added shortly</p>
 </div>
 <p style="position: absolute; left: 0; top: 952px; width: 100%; margin: 0; font-size: 17px; font-style: italic; line-height: 1.6; text-align: center; color: #faf7f0">With love from</p>
 <p style="position: absolute; left: 0; top: 985px; width: 100%; margin: 0; font-size: 17px; line-height: 1.6; text-align: center; color: #faf7f0">Joanna Alex, sister of the groom<br>Aaron Mathew, brother of the bride</p>
@@ -325,10 +333,22 @@ picture{display:contents}
 <p style="margin: 0 auto; max-width: 520px; font-size: 18px; font-style: italic; line-height: 1.6; text-wrap: balance; color: #f2eee4; margin-top: 20px">Kindly reply by <span style="white-space: nowrap">15<sup>th</sup> January 2027</span>, so we can make the right arrangements and host everyone well.</p>
 <div data-if="notSent">
 <form class="form" onsubmit="return false">
+<div class="two" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 44px 80px">
+<div>
 <label for="desktop-name" class="cap">Your name</label>
 <input id="desktop-name" name="name" class="name" type="text" autocomplete="name" placeholder="First and last name" data-on="setName">
 <div data-if="nameWarn" hidden>
 <p class="err" role="alert">Please enter your full name.</p>
+</div>
+</div>
+<div>
+<label for="desktop-whatsapp" class="cap">WhatsApp number</label>
+<input id="desktop-whatsapp" name="whatsapp" class="name" type="tel" autocomplete="tel" placeholder="10-digit number" aria-describedby="desktop-whatsapp-hint" data-on="setPhone">
+<p id="desktop-whatsapp-hint" class="hint">Outside India? Please add your country code.</p>
+<div data-if="phoneWarn" hidden>
+<p class="err" role="alert">Please enter your full WhatsApp number.</p>
+</div>
+</div>
 </div>
 <div class="two" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px 80px; margin-top: 60px">
 <div>
@@ -417,7 +437,7 @@ picture{display:contents}
   var RSVP_URL = 'https://script.google.com/macros/s/AKfycby_VO8XaeGD_T7IY1bG-_4DEsfA5v9291LTf4m_DD3LssTvmjVdD2KxS7df9HuVRtI/exec';
   var WEDDING = Date.parse('2027-02-01T16:15:00+05:30');
   var id = 'r' + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
-  var st = { name: '', wedding: true, reception: true, declined: false, guests: 1, veg: 0, warn: false, nameWarn: false, sending: false, sent: false, failed: false };
+  var st = { name: '', phone: '', phoneWarn: false, wedding: true, reception: true, declined: false, guests: 1, veg: 0, warn: false, nameWarn: false, sending: false, sent: false, failed: false };
   var all = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
 
   // Visit counting (Google Analytics). Never sends names; does nothing outside the real site.
@@ -449,6 +469,7 @@ picture{display:contents}
   }
   var act = {
     setName: function (e) { st.name = e.target.value; st.nameWarn = false; },
+    setPhone: function (e) { st.phone = e.target.value; st.phoneWarn = false; },
     toggleWedding: function () { toggle('wedding'); },
     toggleReception: function () { toggle('reception'); },
     toggleDeclined: function () { st.warn = false; st.declined = !st.declined; st.wedding = st.reception = true; },
@@ -459,18 +480,33 @@ picture{display:contents}
     submit: submit
   };
 
+  // Digits only, so the same guest matches across our sheets. A plain Indian mobile gets 91 in front.
+  function phoneDigits(raw) {
+    var abroad = /^\s*(\+|00)/.test(raw), d = raw.replace(/\D/g, '').replace(/^0+/, '');
+    return !abroad && /^[6-9]\d{9}$/.test(d) ? '91' + d : d;
+  }
+  function focusBox(e, sel) {
+    var root = e.target.closest('.phone, .desk'), box = root && root.querySelector(sel);
+    if (box) box.focus();
+  }
+
   function submit(e) {
     if (st.sending || st.sent) return;
     var name = st.name.trim().replace(/\s+/g, ' ');
     if (!name) {
       st.nameWarn = true; draw();
-      var root = e.target.closest('.phone, .desk'), box = root && root.querySelector('.name');
-      if (box) box.focus();
+      focusBox(e, 'input[name=name]');
+      return;
+    }
+    var phone = phoneDigits(st.phone);
+    if (!st.declined && phone.length < 10) {
+      st.phoneWarn = true; draw();
+      focusBox(e, 'input[name=whatsapp]');
       return;
     }
     var no = st.declined, guests = no ? 0 : st.guests, veg = no ? 0 : st.veg;
     var body = new URLSearchParams({
-      id: id, name: name, coming: no ? 'No' : 'Yes',
+      id: id, name: name, whatsapp: phone, coming: no ? 'No' : 'Yes',
       wedding: !no && st.wedding ? 'Yes' : 'No', reception: !no && st.reception ? 'Yes' : 'No',
       guests: guests, vegetarian: veg
     });
@@ -490,13 +526,13 @@ picture{display:contents}
     var s = Math.floor(Math.max(0, WEDDING - Date.now()) / 1000), p = function (n) { return String(n).padStart(2, '0'); };
     return {
       wedding: !st.declined && st.wedding, reception: !st.declined && st.reception, declined: st.declined, coming: !st.declined,
-      warn: st.warn, nameWarn: st.nameWarn, sent: st.sent, notSent: !st.sent, sending: st.sending, failed: st.failed,
+      warn: st.warn, nameWarn: st.nameWarn, phoneWarn: st.phoneWarn && !st.declined, sent: st.sent, notSent: !st.sent, sending: st.sending, failed: st.failed,
       buttonLabel: st.sending ? 'Sending…' : 'Send my RSVP', firstName: st.name.trim().split(/\s+/)[0],
       guests: st.guests, veg: st.veg,
       days: p(Math.floor(s / 86400)), hours: p(Math.floor(s % 86400 / 3600)), minutes: p(Math.floor(s % 3600 / 60)), seconds: p(s % 60)
     };
   }
-  var ifs = all('[data-if]'), texts = all('[data-t]'), checks = all('[data-checked]'), dis = all('[data-disabled]'), names = all('input[name=name]');
+  var ifs = all('[data-if]'), texts = all('[data-t]'), checks = all('[data-checked]'), dis = all('[data-disabled]'), names = all('input[name=name]'), phones = all('input[name=whatsapp]');
   function draw() {
     var v = values();
     ifs.forEach(function (n) { n.hidden = !v[n.dataset.if]; });
@@ -504,6 +540,7 @@ picture{display:contents}
     checks.forEach(function (n) { n.checked = !!v[n.dataset.checked]; });
     dis.forEach(function (n) { n.disabled = !!v[n.dataset.disabled]; n.setAttribute('aria-busy', v.sending); });
     names.forEach(function (n) { if (n.value !== st.name) n.value = st.name; });
+    phones.forEach(function (n) { if (n.value !== st.phone) n.value = st.phone; });
   }
   all('[data-on]').forEach(function (n) {
     n.addEventListener(n.tagName === 'INPUT' ? (n.type === 'checkbox' ? 'change' : 'input') : 'click', function (e) { act[n.dataset.on](e); draw(); });
